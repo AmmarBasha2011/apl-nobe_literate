@@ -1,0 +1,20 @@
+{
+  "name": "nobe_literate",
+  "package": "nobe-literate",
+  "version": "1.0.0",
+  "title": "مكتبة nobe_literate — مكتبة nobe للغة APL للغة APL",
+  "description": "مكتبة nobe للغة APL. كلمات عربية للغة APL تلف حزمة nobe.",
+  "entry": "nobe_literate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nobe-literate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nobe_literate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nobe_literate"
+}
